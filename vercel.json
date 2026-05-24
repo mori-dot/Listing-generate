@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/listing.js": {
+      "maxDuration": 800
+    },
+    "api/parameters.js": {
+      "maxDuration": 30
+    }
+  }
+}

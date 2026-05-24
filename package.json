@@ -1,0 +1,12 @@
+{
+  "name": "listing-codex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "smoke:dify": "node scripts/smoke-dify.js",
+    "smoke:local": "node scripts/smoke-local.js",
+    "test": "node --test"
+  }
+}

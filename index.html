@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="面向 Amazon UK 的跨境电商 Listing 自动生成工作台"
+    />
+    <title>ListingEngine AI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" aria-label="工作流步骤">
+      <div class="brand">
+        <span class="brand-mark">L</span>
+        <div>
+          <strong>ListingEngine AI</strong>
+          <span>Amazon UK Listing Workspace</span>
+        </div>
+      </div>
+
+      <p class="sidebar-eyebrow">WORKFLOW STEPPER</p>
+      <div class="stepper" id="stepper"></div>
+
+      <button class="primary wide" id="sidebarSubmit" type="button">
+        Start Generation
+      </button>
+    </aside>
+
+    <main class="app-shell">
+      <header class="topbar">
+        <nav class="nav-tabs" aria-label="页面导航">
+          <button class="nav-tab is-active" data-view="overview" type="button">
+            流程说明
+          </button>
+          <button class="nav-tab" data-view="workspace" type="button">
+            生成工作台
+          </button>
+          <button class="nav-tab" data-view="result" type="button">
+            结果预览
+          </button>
+        </nav>
+
+        <div class="top-actions">
+          <span class="current-view" id="currentViewLabel">首页</span>
+          <button class="icon-button" id="restoreDraft" type="button" title="恢复草稿">
+            ↺
+          </button>
+          <button class="ai-pill" type="button" aria-label="AI">AI</button>
+        </div>
+      </header>
+
+      <section class="view is-active" id="overviewView"></section>
+      <section class="view" id="workspaceView"></section>
+      <section class="view" id="resultView"></section>
+    </main>
+
+    <div class="dialog-backdrop" id="dialogBackdrop" hidden>
+      <section
+        class="dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="dialogTitle"
+      >
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="关闭">
+          ×
+        </button>
+        <p class="section-kicker">系统提示</p>
+        <h2 id="dialogTitle">提示</h2>
+        <p id="dialogMessage"></p>
+        <div class="dialog-actions" id="dialogActions">
+          <button class="primary" id="dialogConfirm" type="button">确定</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
