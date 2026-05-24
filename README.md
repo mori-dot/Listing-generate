@@ -1,6 +1,6 @@
-# ListingEngine AI
+# Listing-generate
 
-面向 Amazon UK 的跨境电商 Listing 生成 MVP。前端使用原生 HTML、CSS、JavaScript；后端使用 Vercel 风格的 Node API 代理调用 Dify Workflow，避免把 Dify API Key 暴露到浏览器。
+ListingEngine AI 是面向 Amazon UK 的跨境电商 Listing 生成 MVP。前端使用原生 HTML、CSS、JavaScript；后端使用 Vercel 风格的 Node API 代理调用 Dify Workflow，避免把 Dify API Key 暴露到浏览器。
 
 ## 本地运行
 
